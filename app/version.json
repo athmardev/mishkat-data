@@ -1,20 +1,20 @@
 {
-  "version": "1.0.9",
-  "build": 10,
-  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.9/mishkat-1.0.9.apk",
-  "sha256": "3a59afd51be1f319b1e5cbb8f2f2b8a9111dd4f28ee69a1de76692850c61713f",
-  "size": 276453149,
+  "version": "1.0.10",
+  "build": 11,
+  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.10/mishkat-1.0.10.apk",
+  "sha256": "33b6f045ec1908ba96c2b05083dc8925b2a4aa2ebb71a27a803f8370f679dda5",
+  "size": 277170728,
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.9/mishkat.apk",
-      "sha256": "1b344b0b27cb04c28e32610bd8d3da2c2e7a62f3a076b7e3c0b26473ff0ce9e2",
-      "size": 132910589
+      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.10/mishkat.apk",
+      "sha256": "988714295a6ed7775429b1ac57baea69f1718970bcd98b898572245e275a21fd",
+      "size": 133316872
     },
     "armeabi-v7a": {
-      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.9/mishkat-arm32.apk",
-      "sha256": "16693dfa76055ca9de5ff60966542f6b83b7a5de77dc3b74658bcd72ff9e0eee",
-      "size": 135370899
+      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.10/mishkat-arm32.apk",
+      "sha256": "b63adbd3d3de1a7759d1bb23e48a90b8502b4ce5a4d370645e548785699d9f6b",
+      "size": 135760798
     }
   },
-  "notes": "ويدجت «شريط الصلاة» (الصلاة القادمة وكم باقي عليها، ثم الإقامة بعد الأذان، ثم الشروق بعد الفجر) مع إعداد وقت الإقامة لكل صلاة، وانتقال التحديد والعدّاد في شاشة المواقيت من الفجر إلى الشروق ثم الظهر، وتكبير الشيخ عبدالمجيد السريحي صوتًا افتراضيًا للأذان مع إمكان اختيار ملف آخر، وشاشة «ما الجديد»، وبطاقة الأذونات في الرئيسية تشمل الموقع والميكروفون وتثبيت التحديثات، ودليل استخدام محدّث، وإصلاح ظهور ويدجت الشريط أبيض."
+  "notes": "قسم المتون (تحفة الأطفال والجزرية) مع بحث بلوحة مفاتيح عربية وشريط أدوات للتظليل والعلامات، والنسخ الاحتياطي من الرئيسية (حفظ ومشاركة واستعادة)، وشريط أذونات جديد مع خطوة طاقة لهواتف vivo وSamsung، وجدولة الأذان لثلاثين يومًا، وتجميع التلاوات المحمّلة حسب القارئ، وخصوصية أفضل في نسخ الهاتف الاحتياطي، ورابط سياسة الخصوصية في «حول التطبيق»، وإصلاحات. كتب علوم القرآن المصوّرة غير متاحة مؤقتًا."
 }

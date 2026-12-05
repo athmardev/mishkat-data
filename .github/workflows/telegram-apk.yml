@@ -102,7 +102,7 @@ jobs:
           import os
           v, tag, repo = os.environ['VERSION'], os.environ['TAG'], os.environ['REPO']
           notes = os.environ.get('NOTES', '').strip()
-          head = f"تطبيق مِشكاة {v}\n"
+          head = f"تطبيق مشكاة وذكر {v}\n"
           foot = f"\nنزّل الملف من هنا ثم افتحه لتثبيته، أو حدّث من داخل التطبيق.\nhttps://github.com/{repo}/releases/latest/download/mishkat.apk"
           body = f"\nما الجديد في هذه النسخة:\n{notes}\n" if notes else ""
           cap, extra = head + body + foot, ""

@@ -1,20 +1,15 @@
 {
-  "version": "1.0.11",
-  "build": 12,
-  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.11/mishkat-1.0.11.apk",
-  "sha256": "423bdc18107a476c601c3d093ad5d7984b6238e6df79c51b48e5a05ea1573702",
-  "size": 277170728,
+  "version": "1.0.12",
+  "build": 20,
+  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.12/mishkat-1.0.12.apk",
+  "sha256": "662d897879a52e7c4172d3cd16bca717c13e9c45a28b374ed9eb9a7c355acc95",
+  "size": 277013780,
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.11/mishkat.apk",
-      "sha256": "6ad3e09c2861d9d2bf5aa0a99d8ed8209e9ef9d936e23d36e3aab0b3a243a5e6",
-      "size": 133316872
-    },
-    "armeabi-v7a": {
-      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.11/mishkat-arm32.apk",
-      "sha256": "3f59f2b72b805e75f2f76fef8bc2c8b18495e6712a2f678b71de51a99a660254",
-      "size": 135760798
+      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.12/mishkat.apk",
+      "sha256": "db782eb8d10ddd1687addcf8bb5641b5c6adbf5b25ebd87998a295252b149902",
+      "size": 133028852
     }
   },
-  "notes": "الضغط على تلاوة محمّلة يشغّلها ويفتح صفحتها في المصحف دون إنترنت، وإصلاح فتح المصحف على الصفحة الأولى بعد استعادة النسخة الاحتياطية."
+  "notes": "اسم وأيقونة جديدان «مشكاة وذكر»، وقسم لعلوم القرآن، وتحسينات رفع الأذان، وقرّاء جدد مع البحث والتصنيف، وويدجت شريط الصلاة يتحدّث وحده."
 }

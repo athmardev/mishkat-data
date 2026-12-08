@@ -1,15 +1,15 @@
 {
-  "version": "1.0.12",
-  "build": 20,
-  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.12/mishkat-1.0.12.apk",
-  "sha256": "662d897879a52e7c4172d3cd16bca717c13e9c45a28b374ed9eb9a7c355acc95",
-  "size": 277013780,
+  "version": "1.0.13",
+  "build": 31,
+  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.13/mishkat-1.0.13.apk",
+  "sha256": "754f4652260c913dc0a4870c901c313ce8949d68d4447b7e36c60d186378f230",
+  "size": 277752948,
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.12/mishkat.apk",
-      "sha256": "db782eb8d10ddd1687addcf8bb5641b5c6adbf5b25ebd87998a295252b149902",
-      "size": 133028852
+      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.13/mishkat.apk",
+      "sha256": "5fd39819818e8b5f129a591c4440f89f347ed80ab840fe7701815edc8da25342",
+      "size": 133292884
     }
   },
-  "notes": "اسم وأيقونة جديدان «مشكاة وذكر»، وقسم لعلوم القرآن، وتحسينات رفع الأذان، وقرّاء جدد مع البحث والتصنيف، وويدجت شريط الصلاة يتحدّث وحده."
+  "notes": "واجهة مصحف جديدة بأدوات سريعة، وشريط الصلاة ثابت في الإشعارات، وتنقّل أسرع، وأذونات وإعدادات أوضح."
 }

@@ -1,15 +1,15 @@
 {
-  "version": "1.0.13",
-  "build": 31,
-  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.13/mishkat-1.0.13.apk",
-  "sha256": "754f4652260c913dc0a4870c901c313ce8949d68d4447b7e36c60d186378f230",
-  "size": 277752948,
+  "version": "1.0.14",
+  "build": 67,
+  "apk": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.14/mishkat-1.0.14.apk",
+  "sha256": "f6e2e2d978cbd25286ef3a6ad25b6e7ce357f7b171fddf0d598c368fcff2f44f",
+  "size": 283220662,
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.13/mishkat.apk",
-      "sha256": "5fd39819818e8b5f129a591c4440f89f347ed80ab840fe7701815edc8da25342",
-      "size": 133292884
+      "url": "https://github.com/athmardev/mishkat-data/releases/download/app-v1.0.14/mishkat.apk",
+      "sha256": "133b586bcfdbda71723782f3830588af10822ee0f3e8f38643f2769f6db63a5b",
+      "size": 137335190
     }
   },
-  "notes": "واجهة مصحف جديدة بأدوات سريعة، وشريط الصلاة ثابت في الإشعارات، وتنقّل أسرع، وأذونات وإعدادات أوضح."
+  "notes": "قسم متشابهات القرآن ومفاتيح ضبطها مع اختبار نفسك، ورقم الآية الأخضر في المصحف، وقسم دعاء الاستخارة وأذكار مطوية كفهرس، وتحديد مقطع من الآية، وأذان كامل بصوت الشيخ السريحي، وتحسينات في الأذان والمصحف."
 }
